@@ -115,7 +115,7 @@ function App() {
                   color: 'var(--text-secondary)'
                 }}
                 className="p-2 rounded-lg hover:opacity-80 transition-opacity"
-                title={isDark ? 'Switch to Light Mode' : 'Switch to Dark Mode'}
+                title={isDark ? "☀️" : "🌙"}
               >
                 {isDark ? (
                   <svg className="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">

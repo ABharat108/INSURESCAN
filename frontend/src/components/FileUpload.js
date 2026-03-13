@@ -82,11 +82,15 @@ const FileUpload = ({ onFileUpload, isLoading }) => {
           ) : (
             <div>
               <p style={{ color: 'var(--text-primary)' }} className="font-semibold mb-1">
-                Drop your policy document here
-              </p>
+  Drop your policy document here
+  <br />
+  अपनी बीमा पॉलिसी यहाँ अपलोड करें
+</p>
               <p style={{ color: 'var(--text-muted)' }} className="text-sm">
-                or click to browse (PDF, JPG, PNG)
-              </p>
+  or click to browse (PDF, JPG, PNG)
+  <br />
+  या फ़ाइल चुनने के लिए क्लिक करें
+</p>
             </div>
           )}
         </label>
@@ -101,7 +105,7 @@ const FileUpload = ({ onFileUpload, isLoading }) => {
             style={{ backgroundColor: 'var(--brand-primary)' }}
             className="px-6 py-3 text-white font-medium rounded-lg hover:opacity-90 transition-opacity disabled:opacity-50"
           >
-            {isLoading ? 'Analyzing...' : '🔍 Analyze Policy'}
+            {isLoading ? 'Analyzing... / विश्लेषण हो रहा है...' : '🔍 Analyze Policy / पॉलिसी विश्लेषण'}
           </button>
         )}
         
@@ -115,7 +119,7 @@ const FileUpload = ({ onFileUpload, isLoading }) => {
           }}
           className="px-6 py-3 font-medium rounded-lg hover:opacity-90 transition-opacity disabled:opacity-50"
         >
-          🎯 Quick Demo
+          🎯 Quick Demo / त्वरित डेमो
         </button>
       </div>
 
@@ -123,6 +127,7 @@ const FileUpload = ({ onFileUpload, isLoading }) => {
       <div className="mt-6 text-center">
         <p style={{ color: 'var(--text-muted)' }} className="text-xs">
           Supported: PDF documents, scanned images (JPG, PNG)
+          समर्थित: पीडीएफ दस्तावेज़ और स्कैन की गई छवियाँ
         </p>
       </div>
     </div>

@@ -13,6 +13,9 @@ from PIL import Image
 import pytesseract
 from dotenv import load_dotenv
 
+
+pytesseract.pytesseract.tesseract_cmd = r"C:\Program Files\Tesseract-OCR\tesseract.exe"
+
 # Load environment variables
 load_dotenv()
 

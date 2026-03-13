@@ -120,7 +120,7 @@ const ResultsDashboard = ({ data, onReset }) => {
   ];
 
   return (
-    <div className="max-w-5xl mx-auto px-4 py-8">
+    <div className="max-w-6xl mx-auto px-4 py-10 fade-in">
       {/* Header */}
       <div className="flex flex-col sm:flex-row justify-between items-start sm:items-center gap-4 mb-8">
         <div>
@@ -160,7 +160,7 @@ const ResultsDashboard = ({ data, onReset }) => {
           border: `2px solid ${scoreColor.bg}`,
           borderRadius: '16px'
         }} 
-        className="p-6 mb-8"
+        className="p-8 mb-8 dashboard-card"
       >
         <div className="flex flex-col md:flex-row gap-6">
           {/* Score Circle */}
@@ -173,7 +173,7 @@ const ResultsDashboard = ({ data, onReset }) => {
                 border: `4px solid ${scoreColor.bg}`,
                 backgroundColor: scoreColor.light
               }}
-              className="flex items-center justify-center"
+              className="flex items-center justify-center score-circle"
             >
               <div className="text-center">
                 <div style={{ color: scoreColor.bg }} className="text-4xl font-bold">{safetyScore}</div>
@@ -230,7 +230,7 @@ const ResultsDashboard = ({ data, onReset }) => {
                 color: activeTab === tab.id ? 'white' : 'var(--text-secondary)',
                 border: activeTab === tab.id ? 'none' : '1px solid var(--border-color)'
               }}
-              className="flex items-center gap-2 px-4 py-2.5 rounded-lg font-medium text-sm whitespace-nowrap transition-all"
+              className="flex items-center gap-2 px-4 py-2.5 rounded-lg font-medium text-sm whitespace-nowrap transition-all tab-btn"
             >
               <span>{tab.icon}</span>
               <span>{tab.label}</span>
@@ -263,7 +263,7 @@ const ResultsDashboard = ({ data, onReset }) => {
                     <div style={{ backgroundColor: 'var(--bg-tertiary)' }} className="h-2 rounded-full overflow-hidden">
                       <div 
                         style={{ backgroundColor: getRiskBarColor(value), width: `${value * 10}%` }}
-                        className="h-full rounded-full transition-all duration-500"
+                        className="h-full rounded-full risk-bar"
                       />
                     </div>
                   </div>
@@ -317,7 +317,7 @@ const ResultsDashboard = ({ data, onReset }) => {
                     <div 
                       key={index} 
                       style={{ backgroundColor: styles.bg, border: `1px solid ${styles.border}` }}
-                      className="rounded-xl p-4"
+                      className="rounded-xl p-4 redflag-card"
                     >
                       <div className="flex items-start gap-3">
                         <div 
@@ -378,7 +378,7 @@ const ResultsDashboard = ({ data, onReset }) => {
                 <div 
                   key={index} 
                   style={{ backgroundColor: 'var(--success-light)', border: '1px solid var(--success)' }}
-                  className="rounded-xl p-4"
+                  className="rounded-xl p-4 benefit-card"
                 >
                   <div className="flex items-start gap-3">
                     <div 
@@ -450,7 +450,7 @@ const ResultsDashboard = ({ data, onReset }) => {
                   <div 
                     key={index} 
                     style={{ backgroundColor: 'var(--bg-card)', border: '1px solid var(--border-color)' }}
-                    className="rounded-xl p-4"
+                    className="rounded-xl p-4 glossary-card"
                   >
                     <div className="flex items-start gap-3">
                       <div 
